@@ -1,0 +1,30 @@
+import requests
+import os
+from dotenv import load_dotenv
+
+load_dotenv()
+
+SERPER_API_KEY = os.getenv(
+    "SERPER_API_KEY"
+)
+
+def get_company_news(company):
+
+    url = "https://google.serper.dev/search"
+
+    payload = {
+        "q": f"{company} latest news market trends competitors"
+    }
+
+    headers = {
+        "X-API-KEY": SERPER_API_KEY,
+        "Content-Type": "application/json"
+    }
+
+    response = requests.post(
+        url,
+        headers=headers,
+        json=payload
+    )
+
+    return response.json()

@@ -1,0 +1,33 @@
+.main {
+    padding-top: 1rem;
+}
+
+.block-container {
+    max-width: 1400px;
+    padding-top: 2rem;
+}
+
+.stMetric {
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 12px;
+    padding: 12px;
+}
+
+.stTabs [data-baseweb="tab-list"] {
+    gap: 20px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    height: 50px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-radius: 10px;
+}
+
+h1 {
+    font-weight: 700;
+}
+
+div[data-testid="stSidebar"] {
+    border-right: 1px solid rgba(255,255,255,0.1);
+}
